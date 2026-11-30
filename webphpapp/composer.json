@@ -1,0 +1,21 @@
+{
+    "name": "korisnik/webphpapp",
+    "description": "Application for monitoring physical activity, measuring weight and calculating bmi index.",
+    "autoload": {
+        "psr-4": {
+            "Korisnik\\Webphpapp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Josip1234",
+            "email": "jbosnjak3@gmail.com"
+        }
+    ],
+    "require": {
+        "phpgraph/phpgraph": "^1.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    }
+}
