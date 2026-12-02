@@ -26,6 +26,11 @@
              <li class="nav-item">
           <a class="nav-link" href="bmi.php">Provjera indeksa tjelesne mase</a>
         </li>
+         <li class="nav-item">
+          <a class="nav-link" href="graphs.php">Grafikoni promjena</a>
+        </li>
+
+
       </ul>
     </div>
   </div>

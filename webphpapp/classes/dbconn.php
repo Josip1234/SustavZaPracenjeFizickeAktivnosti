@@ -11,8 +11,8 @@ class DatabaseConnection{
     function __construct()
     {
         $this->host="localhost";
-        $this->user="root";
-        $this->pass="";
+        $this->user="phs";
+        $this->pass="ilovetraining";
         $this->db="physical";
         $this->charset="utf8";
     }

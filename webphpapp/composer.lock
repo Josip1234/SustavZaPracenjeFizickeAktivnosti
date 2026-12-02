@@ -8,23 +8,24 @@
     "packages": [
         {
             "name": "phpgraph/phpgraph",
-            "version": "1.0.7",
+            "version": "1.0.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Troopster19/PhpGraph.git",
-                "reference": "95114be3e2065fce7fbf3dbf7af8d7b8f11e3e1b"
+                "reference": "c46d79faf6fab6ebdd6cb5443603e9da027a5bca"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Troopster19/PhpGraph/zipball/95114be3e2065fce7fbf3dbf7af8d7b8f11e3e1b",
-                "reference": "95114be3e2065fce7fbf3dbf7af8d7b8f11e3e1b",
+                "url": "https://api.github.com/repos/Troopster19/PhpGraph/zipball/c46d79faf6fab6ebdd6cb5443603e9da027a5bca",
+                "reference": "c46d79faf6fab6ebdd6cb5443603e9da027a5bca",
                 "shasum": ""
             },
             "require": {
-                "php": ">=5.0.0"
+                "ext-gd": "*",
+                "php": "^7.3 || ^8.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^9.1"
+                "phpunit/phpunit": "^9.6"
             },
             "type": "library",
             "autoload": {
@@ -46,9 +47,9 @@
             ],
             "support": {
                 "issues": "https://github.com/Troopster19/PhpGraph/issues",
-                "source": "https://github.com/Troopster19/PhpGraph/tree/1.0.7"
+                "source": "https://github.com/Troopster19/PhpGraph/tree/1.0.8"
             },
-            "time": "2026-11-24T02:50:10+00:00"
+            "time": "2026-11-24T03:02:13+00:00"
         }
     ],
     "packages-dev": [
